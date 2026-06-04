@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formularios</title>
+</head>
+<body>
+    <form="registarardatotos.php" method="post" > ingrese su nombre
+        <input type="text" name="nombre" size="20" value="ingrese aqui si nombre"> <br>
+        ingrse su contrseña 
+        <input type="password" name="clave" size="18" value="" > <br> <!--cajita para  ingresar datos type = lo que hece -->
+        <input type="submit" value="enviar"> <br> <br> <!-- boton enviar-->
+        <input type="reset" value="borrar"> <br> <br>  <!-- boton para resetear-->
+        comentarios <br>
+        <textarea name="comentarios" role="10" cols="38" >favor no comentar</textarea> <!--area para poner un texto cols = ancho en caracteres -->
+        <br> <br>
+        <input type="checkbox" name="color" checked> rojo <br> <!--cajita de seleccion-->
+        <input type="checkbox" name="color"> azul <br>
+        <input type="checkbox" name="color"> morado <br>
+        <input type="checkbox" name="color"> verde <br>
+        <input type="checkbox" name="color"> amarillo <br> <br>
+<!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+        <input type="radio" name=" grado" value="1"> primaria <br> <!-- seleccionar cerculo -->
+        <input type="radio" name=" grado" value="2">  secundaria <br>
+        <input type="radio" name=" grado" value="3"> media <br>
+        <input type="radio" name=" grado" value="4" checked>  tecnologuica  <br> <br>
+<!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+            numero <br>
+            <select name="numero" id="">
+            <option value="1" selected>  1</option>
+            <option value="2"> 2</option>
+            <option value="3"> 3</option>
+            <option value="4"> 4</option>
+            <option value="5"> 5</option>
+        </select> <br> <br>
+<!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+        pais <br>
+            <select name="equipo" size="5" multiple>
+            <option value="1" checked> chile</option>
+            <option value="2"> paraguai</option>
+            <option value="3"> brasil</option>
+            <option value="4"> argentina</option>
+            <option value="5"> peru</option>
+        </select> <br> <br>
+        
+<!--select (agrupamiento de opciones)-->
+        <p>continente</p>
+        <select name="equipo" size="5" multiple>
+            <optgroup label="latam">
+            <option value="1"> chile</option>
+            <option value="2"> paraguai</option>
+            <option value="3"> brasil</option>
+            <option value="4"> argentina</option>
+            <option value="5" selected> peru</option>
+            </optgroup>
+            <optgroup label="eropa">
+                <option value="1">españa</option>
+                <option value="2">rucia</option>
+                <option value="2">inglaterra</option>
+                <option value="2">zuecia</option>
+                <option value="2" selected>kasagistan</option>
+                <option value="2">hitalia</option>
+            </optgroup>
+        </select> <br> <br>
+        <!--control enviar-->
+        <input type="submit" value="enviar" />
+        <!--control reset-->
+        <input type="reset" value="borrar" />
+        <br>
+        <br>
+<!--imput botom-->
+
+<input type="button" name="boton 7" value="7">
+<input type="button" name="boton 8" value="8">
+<input type="button" name="boton 9" value="9">
+<br>
+<input type="button" name="boton 4" value="4">
+<input type="button" name="boton 5" value="5">
+<input type="button" name="boton 6" value="6">
+<br>
+<input type="button" name="boton 1" value="1">
+<input type="button" name="boton 2" value="2">
+<input type="button" name="boton 3" value="3">
+<input type="button" name="boton +" value="+">
+
+<br>
+<input type="button" name="boton 0" value="0">
+<input type="button" name="boton =" value="=">
+<input type="button" name=" boton -" value="-">
+<br>
+<br>
+<!--input file-->
+<p>ingrese su archivo</p>
+<input type="file" name="archivo">
+<br>
+<br>
+        <input type="hidden" value="10:00">
+        
+        <!--boton enviar-->
+        <button type="submit">enviar <img src="../imag/enviar_guardar.png" alt="enviar"></button>
+        <!--boton enviar-->
+        <button type="reset">borrar <img src="../imag/borrar.png" alt=" borrar"></button>
+        <br>
+        <br>
+        <fieldset>
+            <legend>datos personales</legend>
+            nombre: <br>
+            <input type="text" name="nombre" value="ingrse su nombre"> <br>
+            edad: <br>
+            <input type="text" name="edad" value="ingrse su edad"> <br>
+            id: <br>
+            <input type="text" name="id" value=" ingrse su numerode identificacion"> <br>
+        </fieldset>
+
+    </form=>
+
+</form>
+</body>
+</html>
